@@ -56,6 +56,7 @@ intellijPlatform {
     pluginConfiguration {
         version = providers.gradleProperty("pluginVersion")
         changeNotes = """
+            <p><b>0.2.2</b>: description now includes a disclaimer; no functional changes.</p>
             <p><b>0.2.1</b>: compatibility with PyCharm 2026.3 (no deprecated API).</p>
             <p><b>0.2.0</b>: published as Saarthi AI. Everything stays on your machine.</p>
             <ul>

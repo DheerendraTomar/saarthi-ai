@@ -1,6 +1,6 @@
 # localpilot-core
 
-The Rust sidecar behind LocalPilot, a Copilot-style plugin for VS Code and
+The Rust sidecar behind LocalPilot, an AI coding assistant plugin for VS Code and
 PyCharm that runs entirely against a local [Ollama](https://ollama.com). One
 core process serves one workspace: IDE clients spawn it and speak
 newline-delimited JSON-RPC 2.0 over stdio. It owns the document overlay

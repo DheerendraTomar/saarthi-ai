@@ -1,8 +1,8 @@
 {
   "name": "ollama-pilot",
   "displayName": "Saarthi AI",
-  "description": "Copilot-style inline completions and agent chat, running entirely on your machine via Ollama.",
-  "version": "0.3.0",
+  "description": "AI coding assistant: inline completions and agent chat, running entirely on your Mac via a local, sandboxed Ollama.",
+  "version": "0.3.1",
   "icon": "media/icon.png",
   "publisher": "thelaconicguy",
   "private": true,
@@ -273,6 +273,6 @@
     "ovsx": "^1.3.0",
     "typescript": "5.6.3",
     "typescript-eslint": "8.15.0",
-    "vitest": "2.1.5"
+    "vitest": "2.1.9"
   }
 }

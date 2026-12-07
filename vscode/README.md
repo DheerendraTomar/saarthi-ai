@@ -1,6 +1,6 @@
 # LocalPilot for VS Code
 
-Copilot-style inline completions and an agent chat, running entirely on your machine via Ollama.
+An AI coding assistant: inline completions and an agent chat, running entirely on your machine via Ollama.
 
 ## Keybinding
 
@@ -218,3 +218,11 @@ npm run test:e2e -w vscode # real VS Code 1.142.0 (cached in vscode/.vscode-test
 
 The e2e smoke sets `LOCALPILOT_FAKE_CORE=1`, so it launches `test/fakeCore.mjs`
 instead of the Rust core and needs neither the core nor Ollama.
+
+## Disclaimer
+
+Saarthi AI is provided "as is" under the MIT License, without warranty of any kind.
+AI suggestions, edits and commands can be wrong or insecure: review them before you
+approve or use them. You are responsible for your code, the commands you approve, and
+complying with the licenses and usage policies of the models you use. Saarthi AI is not
+affiliated with Ollama, the Qwen team or Microsoft.

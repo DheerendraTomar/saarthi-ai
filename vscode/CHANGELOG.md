@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.3.1 — 2026-12-07
+
+- Listing: describes Saarthi AI as an AI coding assistant and adds a disclaimer (provided as is; review AI edits and commands; model licenses apply; no affiliation).
+- Development tooling security updates (test and packaging tools only; nothing that ships changed).
+
 ## 0.3.0 — 2026-10-27
 
 - Nothing leaves the machine: `localpilot.ollamaUrl` must point at this machine (localhost, 127.0.0.0/8, `::1`); other hosts are refused. The bundled core ignores proxies and redirects.

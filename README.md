@@ -4,7 +4,7 @@ Published as **Saarthi AI** ([primelab.site/saarthi](https://primelab.site/saart
 VS Code Marketplace / Open VSX `thelaconicguy.ollama-pilot`, JetBrains Marketplace
 `site.primelab.saarthi`. MIT licensed.
 
-A Copilot-style coding assistant that runs entirely on your machine: inline
+An AI coding assistant that runs entirely on your machine: inline
 (ghost text) completions and an agent chat that can edit files and run commands
 with your approval, backed by a local [Ollama](https://ollama.com). Nothing
 leaves your machine.
@@ -53,8 +53,8 @@ ollama serve &                           # pull first; afterwards use the sandbo
 ollama pull qwen2.5-coder:0.5b-base      # completions
 ollama pull qwen3.8:27b-mlx              # chat
 npm ci
-bash scripts/package-vscode.sh           # → dist/localpilot-0.3.0-darwin-arm64.vsix
-code --install-extension dist/localpilot-0.3.0-darwin-arm64.vsix --force
+bash scripts/package-vscode.sh           # → dist/localpilot-0.3.1-darwin-arm64.vsix
+code --install-extension dist/localpilot-0.3.1-darwin-arm64.vsix --force
 ```
 
 Open a folder in VS Code: ghost text appears as you type, and `Cmd+Shift+L`
@@ -82,12 +82,20 @@ Needs a JDK 25 (e.g. Temurin 25), Node.js 20+, and Rust to build the core (or
 
 ```sh
 npm ci
-bash scripts/package-jetbrains.sh        # → dist/localpilot-jetbrains-0.2.0.zip
+bash scripts/package-jetbrains.sh        # → dist/localpilot-jetbrains-0.2.2.zip
 ```
 
 In PyCharm: **Settings → Plugins → ⚙ → Install Plugin from Disk…** →
-`dist/localpilot-jetbrains-0.2.0.zip` (it loads without a restart; if an open
+`dist/localpilot-jetbrains-0.2.2.zip` (it loads without a restart; if an open
 project looks inert, reopen it). With Ollama running and the
 models pulled (above), ghost text appears in files and notebook cells, and
 `Cmd+Shift+L` opens the chat tool window. Settings, the manual smoke checklist and
 known limitations are in [`jetbrains/README.md`](jetbrains/README.md).
+
+## Disclaimer
+
+Saarthi AI is provided "as is" under the MIT License, without warranty of any kind.
+AI suggestions, edits and commands can be wrong or insecure: review them before you
+approve or use them. You are responsible for your code, the commands you approve, and
+complying with the licenses and usage policies of the models you use. Saarthi AI is not
+affiliated with Ollama, the Qwen team or Microsoft, JetBrains or Project Jupyter.

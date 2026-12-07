@@ -249,3 +249,11 @@ from `../dist/core/` (run `scripts/build-core.sh` once) and the chat UI from
    JetBrains reviews new plugins by hand before they appear.
 3. **Later releases:** bump `pluginVersion` in `gradle.properties` and the change notes in
    `build.gradle.kts`, then `PUBLISH_TOKEN=<Marketplace token> ./gradlew publishPlugin`.
+
+## Disclaimer
+
+Saarthi AI is provided "as is" under the MIT License, without warranty of any kind.
+AI suggestions, edits and commands can be wrong or insecure: review them before you
+approve or use them. You are responsible for your code, the commands you approve, and
+complying with the licenses and usage policies of the models you use. Saarthi AI is not
+affiliated with Ollama, the Qwen team or JetBrains.
